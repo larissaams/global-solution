@@ -1,3 +1,11 @@
+#Integrantes do projeto
+Anny Elly Panjota Martin RM565055
+
+Larissa Machado Silva RM564168
+
+Raira De Teves Costa RM564850
+
+
 #Sobre o Projeto 
 
 Sistema desenvolvido em **Java** para simular o monitoramento e controle de uma nave espacial, incluindo sensores, telemetria, propulsão e gerenciamento de dados da missão. O projeto foi criado para a **Global Solution** 2026 com foco na aplicação dos conceitos de **Programação Orientada a Objetos**. 
@@ -30,7 +38,7 @@ Sistema desenvolvido em **Java** para simular o monitoramento e controle de uma 
 
  
 
-#Estrutura do Projeto 
+##Estrutura do Projeto 
 
 `src/`
  
